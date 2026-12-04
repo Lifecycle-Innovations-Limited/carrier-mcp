@@ -1,27 +1,67 @@
-# Carrier MCP — Project Context
+# Carrier MCP
 
 ## What This Is
 
-Carrier MCP: programmable eSIM and mobile connectivity for agents — manage eSIM fleets, create and sell connectivity plans, simulate an order with a free test eSIM. npm package @carrierllc/mcp; MCP registry name llc.carrier/mcp.
+Carrier MCP is the agent-facing control surface for Carrier's programmable eSIM and mobile connectivity platform. It lets agents and MCP clients manage connectivity through read, write, and admin tools, with a free test eSIM simulation as the on-ramp to live use.
 
 ## Core Value
 
-MCP package surface under Carrier v1.2. The [npm package](https://www.npmjs.com/package/@carrierllc/mcp/v/0.13.99) is at 0.13.99. This repository’s `server.json` declares 0.13.89. The Carrier monorepo tracks MCP tool-surface verification in its own planning tree.
+Agents can operate Carrier's connectivity platform through a complete, predictable, and safe MCP surface.
 
 ## Requirements
 
-See [REQUIREMENTS.md](REQUIREMENTS.md). Record Phase 1 requirements when the registry and package work is planned.
+### Validated
 
-## Entity
+(None yet — ship to validate)
 
-Lifecycle Innovations Limited.
+### Active
 
-## GSD Project
+- [ ] Keep the MCP tool and prompt surface complete and consistent with Carrier's live API.
+- [ ] Make read, write, and admin capabilities clear, correct, safe, and predictable for agents.
+- [ ] Preserve a safe test-eSIM simulation path before live connectivity operations.
+- [ ] Make npm releases predictable and preserve the Homebrew tap and Carrier CLI distribution contracts.
 
-Amp project Carrier (additional repo); this repo's own stand lives here from 2026-12-04 (Sam's norm: one GSD project per repo).
+### Out of Scope
 
-Seed created 2026-12-04 under Sam's norm (GSD-workspace = Amp project, one GSD project per repo). Seed stand source: Carrier coordinator stand as recorded in carrier.llc .planning/STATE.md (2026-12-02) and the Carrier coordinator Stand (pilot project 47). Current Carrier milestone v1.2. No repo-specific GSD plans exist yet, so no countable plan progress is claimed.
+- Building Carrier's core connectivity platform or its user-facing storefront — this repository provides the MCP interface to that platform.
+- Changing live connectivity behavior without explicit safety, idempotency, and compatibility requirements — write and admin operations affect live service.
 
-## Current Milestone
+## Context
 
-**v1.2 — Growth + Operator Acquisition** (see ROADMAP.md and STATE.md)
+- This repository is the primary agent-facing product surface for Carrier, part of the joint Carrier and Mango platform goal.
+- The current platform milestone is v1.2 Growth + Operator Acquisition.
+- At seed time, the README describes 161 tools (80 read, 61 write, 20 admin) and 5 prompts. Treat these counts as a baseline to verify against the implementation and live API, not as an invariant if the product evolves.
+- The server is distributed as `@carrierllc/mcp`; its release workflow also updates the `homebrew-carrier` tap formula. Local stdio installation uses `npx -y -p @carrierllc/mcp carrier-mcp`.
+- The documented free `test_global_1gb` test eSIM supports a simulation-first onboarding path.
+
+## Constraints
+
+- **Safety**: Write and admin tools act on live connectivity; safe defaults and idempotency semantics are part of the product.
+- **Compatibility**: Releases must preserve the npm, Homebrew tap, and Carrier CLI contracts.
+- **Platform dependency**: Tool behavior depends on Carrier APIs and their current contracts.
+
+## Key Decisions
+
+| Decision | Rationale | Outcome |
+|----------|-----------|---------|
+| Treat the MCP server as Carrier's primary agent-facing product surface | This repository is the agent interface through which users operate the platform | — Pending |
+| Keep simulation as the safe on-ramp to live operations | Users should be able to try the ordering flow before affecting live connectivity | — Pending |
+
+## Evolution
+
+This document evolves at phase transitions and milestone boundaries.
+
+**After each phase transition** (via `/gsd-transition`):
+1. Requirements invalidated? Move to Out of Scope with reason.
+2. Requirements validated? Move to Validated with phase reference.
+3. New requirements emerged? Add to Active.
+4. Decisions to log? Add to Key Decisions.
+5. Update this description if the product has drifted.
+
+**After each milestone** (via `/gsd-complete-milestone`):
+1. Review all sections and confirm the core value still sets the right priority.
+2. Audit Out of Scope and its reasoning.
+3. Update Context with the current platform state, feedback, and metrics.
+
+---
+*Last updated: 2026-12-04 after project initialization*
