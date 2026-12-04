@@ -11,7 +11,6 @@ progress:
   completed_phases: 0
   total_plans: 0
   completed_plans: 0
-  percent: 0
 ---
 
 # Carrier MCP — Project State
@@ -22,10 +21,10 @@ progress:
 
 **v1.2 — Growth + Operator Acquisition** (executing)
 
-MCP package surface under Carrier v1.2. Last delivery fact recorded by the Carrier coordinator: npm @carrierllc/mcp 0.13.98 (carrier.llc .planning/STATE.md, 2026-12-02). Phase 23 (MCP Tool Surface Coverage) is defined in carrier.llc .planning; verification outstanding there.
+MCP package surface under Carrier v1.2. The [npm package](https://www.npmjs.com/package/@carrierllc/mcp/v/0.13.99) is at 0.13.99. This repository’s server.json declares 0.13.89. The Carrier monorepo tracks MCP tool-surface verification in its own planning tree.
 
 ## Seed stand (source)
 
 Carrier coordinator stand as recorded in carrier.llc .planning/STATE.md (2026-12-02) and the Carrier coordinator Stand (pilot project 47). Current Carrier milestone v1.2. No repo-specific GSD plans exist yet, so no countable plan progress is claimed.
 
-No countable GSD plans exist in this repo yet: the current phase is in progress without defined plans, so progress is reported as running/unmeasured rather than as a percentage. The responsible coordinator confirms or corrects this seed stand.
+No countable GSD plans exist in this repo yet: the current phase is in progress without defined plans, so progress is reported as running/unmeasured rather than as a percentage. The next planning step is to define Phase 1 requirements and plans.

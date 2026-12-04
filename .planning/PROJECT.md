@@ -6,7 +6,11 @@ Carrier MCP: programmable eSIM and mobile connectivity for agents — manage eSI
 
 ## Core Value
 
-MCP package surface under Carrier v1.2. Last delivery fact recorded by the Carrier coordinator: npm @carrierllc/mcp 0.13.98 (carrier.llc .planning/STATE.md, 2026-12-02). Phase 23 (MCP Tool Surface Coverage) is defined in carrier.llc .planning; verification outstanding there.
+MCP package surface under Carrier v1.2. The [npm package](https://www.npmjs.com/package/@carrierllc/mcp/v/0.13.99) is at 0.13.99. This repository’s `server.json` declares 0.13.89. The Carrier monorepo tracks MCP tool-surface verification in its own planning tree.
+
+## Requirements
+
+See [REQUIREMENTS.md](REQUIREMENTS.md). Record Phase 1 requirements when the registry and package work is planned.
 
 ## Entity
 
