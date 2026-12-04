@@ -54,23 +54,23 @@ Which phases cover each requirement. Populated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| MAP-01 | Pending | Pending |
-| SURF-01 | Pending | Pending |
-| AUTH-01 | Pending | Pending |
-| AUTH-02 | Pending | Pending |
-| SAFE-01 | Pending | Pending |
-| ORDR-01 | Pending | Pending |
-| SIM-01 | Pending | Pending |
-| MCP-01 | Pending | Pending |
-| MCP-02 | Pending | Pending |
-| REL-01 | Pending | Pending |
-| REL-02 | Pending | Pending |
-| DOC-01 | Pending | Pending |
+| MAP-01 | Phase 1 | Pending |
+| SURF-01 | Phase 2 | Pending |
+| AUTH-01 | Phase 2 | Pending |
+| AUTH-02 | Phase 2 | Pending |
+| SAFE-01 | Phase 3 | Pending |
+| ORDR-01 | Phase 3 | Pending |
+| SIM-01 | Phase 3 | Pending |
+| MCP-01 | Phase 4 | Pending |
+| MCP-02 | Phase 4 | Pending |
+| REL-01 | Phase 5 | Pending |
+| REL-02 | Phase 5 | Pending |
+| DOC-01 | Phase 5 | Pending |
 
 **Coverage:**
 - v1 requirements: 12 total
-- Mapped to phases: 0
-- Unmapped: 12 ⚠️
+- Mapped to phases: 12
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-12-04*  
