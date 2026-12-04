@@ -1,5 +1,9 @@
 # Roadmap: Carrier MCP
 
+## Active Milestone: v1.2 — Growth + Operator Acquisition
+
+Phase 1 is executing with zero defined plans; progress remains unmeasured.
+
 **Mode:** MVP  
 **Granularity:** Standard
 
@@ -79,7 +83,7 @@ Deliver a reliable v1 agent surface for operating Carrier connectivity through f
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Production Source Mapping | 0/TBD | Not started | - |
+| 1. Production Source Mapping | 0 defined | Executing, progress unmeasured | - |
 | 2. Tool Surface & Credential Access | 0/TBD | Not started | - |
 | 3. Safe Order Lifecycle | 0/TBD | Not started | - |
 | 4. MCP Transport Compatibility | 0/TBD | Not started | - |
