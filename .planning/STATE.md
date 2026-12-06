@@ -10,6 +10,7 @@ progress:
   completed_phases: 0
   total_plans: 0
   completed_plans: 0
+  percent: 0
 ---
 
 # Project State
@@ -29,7 +30,7 @@ Plan: 0 defined
 Status: Executing; progress unmeasured
 Last activity: 2026-12-04 — Roadmap created and requirement traceability mapped
 
-**Progress:** Unmeasured (0 plans defined)
+**Progress:** Total percent 0% (0/5 phases completed; 0/0 plans defined). The running v1.2 milestone is at 0%.
 
 ## Performance Metrics
 
